@@ -151,7 +151,7 @@ Hi, I'm **Vishal Yadav**, a developer based in **Prayagraj, Uttar Pradesh, India
   <a href="https://www.linkedin.com/in/vishal-yadav-934407321">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://www.instagram.com/vishalyadav0001">
+  <a href="https://www.instagram.com/vishallyadav0001">
     <img src="https://img.shields.io/badge/Instagram-Follow-pink?style=for-the-badge&logo=instagram"/>
   </a>
 </p>
