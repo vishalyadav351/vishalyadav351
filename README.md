@@ -1,14 +1,17 @@
-<h1 align="center">Hi 👋, I'm Vishal</h1>
+<h1 align="center">Hi 👋, I'm Vishal Yadav</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+I'm+Vishal;B.Tech+CSE+(Data+Science);MERN+Stack+Developer;Data+Analyst;Machine+Learning+Enthusiast;Android+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+I'm+Vishal+Yadav;B.Tech+CSE+(Data+Science);MERN+Stack+Developer;Data+Analyst;Machine+Learning+Enthusiast;Android+Developer" alt="Vishal Yadav - Full-Stack Developer & Data Science" />
 </p>
 
 <p align="center">
-  <b>Aspiring Data Scientist & Full-Stack Developer | B.Tech CSE (Data Science) Student</b>
+  <b>Vishal Yadav — Full-Stack Developer & Data Science Student | Prayagraj, Uttar Pradesh, India</b>
 </p>
 
 <p align="center">
+  <a href="https://vishalydv.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-vishalydv.vercel.app-00F7FF?style=flat-square&logo=vercel&logoColor=black" alt="Vishal Yadav Portfolio" />
+  </a>
   <img src="https://img.shields.io/badge/Domain-Data%20Science%20%26%20Analytics-00F7FF?style=flat-square" />
   <img src="https://img.shields.io/badge/Engineering-MERN%20%26%20Mobile%20Systems-success?style=flat-square" />
   <img src="https://img.shields.io/badge/Core-DSA%20%26%20Problem%20Solving-orange?style=flat-square" />
@@ -18,11 +21,14 @@
 
 ### 🧠 About Me
 
-* 🎓 **B.Tech CSE (Data Science)** student focused on real-world engineering and product architecture.
-* 💻 Core expertise in **MERN Stack, Backend APIs, Cloud Tools, and Mobile App Ecosystems**.
-* 📊 Deeply invested in **Data Analytics pipelines, Business Intelligence dashboards, and Predictive Modeling**[cite: 2, 7].
-* 🧠 Robust problem-solving architecture with a strong foundation in **Data Structures & Algorithms (DSA)**[cite: 7].
-* ⚡ Building secure, production-grade, and enterprise-scalable software.
+Hi, I'm **Vishal Yadav**, a developer based in **Prayagraj, Uttar Pradesh, India**.
+
+- 🎓 **B.Tech CSE (Data Science)** student focused on real-world engineering and product architecture.
+- 💻 Core expertise in **MERN Stack, Full-Stack Web Development, Backend APIs, Cloud Tools, and Mobile App Ecosystems**.
+- 📊 Deeply invested in **Data Analytics pipelines, Business Intelligence dashboards (Power BI, Tableau), and Predictive Modeling**.
+- 🧠 Robust problem-solving architecture with a strong foundation in **Data Structures & Algorithms (DSA)** using Java.
+- ⚡ Building secure, production-grade, and enterprise-scalable software.
+- 🌐 Explore my work on my official portfolio: **[vishalydv.vercel.app](https://vishalydv.vercel.app)**
 
 ---
 
@@ -84,10 +90,10 @@
 
 | Project Name | Architecture & Tech | System Summary |
 | :--- | :--- | :--- |
-| **StudySync AI** | `React` `Node.js` `Express` `MongoDB` `Postman` | **Student Collaboration Platform.** Integrated responsive state components with secure REST APIs for real-time data handling, automated workflow syncing, and endpoint optimization[cite: 7]. |
-| **DataSentinal AI** | `Python` `FastAPI` `MySQL` `SQLAlchemy` | **Intelligent Data Dictionary Agent.** Production backend engineered for high-throughput CSV-to-SQL ingestion and real-time schema discovery[cite: 7]. |
-| **VyfocuesX** | `Kotlin` `Google ML Kit` `Android Studio` | **AI Document Scanner App.** Engineered an on-device OCR engine with precise matrix transformations for text extraction and local PDF compilation[cite: 7]. |
-| **Daily Coding Journey** | `Java` `Algorithms` `Data Structures` | **DSA LeetCode Engine.** Strategic repository tracking continuous complexity optimization across core problem-solving structures[cite: 7]. |
+| **[StudySync AI](https://github.com/vishalyadav351/StudySync-AI)** | `React` `Node.js` `Express` `MongoDB` `Postman` | **Student Collaboration Platform.** Integrated responsive state components with secure REST APIs for real-time data handling, automated workflow syncing, and endpoint optimization. |
+| **DataSentinal AI** | `Python` `FastAPI` `MySQL` `SQLAlchemy` | **Intelligent Data Dictionary Agent.** Production backend engineered for high-throughput CSV-to-SQL ingestion and real-time schema discovery. |
+| **VyfocuesX** | `Kotlin` `Google ML Kit` `Android Studio` | **AI Document Scanner App.** Engineered an on-device OCR engine with precise matrix transformations for text extraction and local PDF compilation. |
+| **Daily Coding Journey** | `Java` `Algorithms` `Data Structures` | **DSA LeetCode Engine.** Strategic repository tracking continuous complexity optimization across core problem-solving structures. |
 
 ---
 
@@ -129,9 +135,12 @@
 
 ---
 
-### 🌐 Connect With Me
+### 🌐 Connect With Vishal Yadav
 
 <p align="center">
+  <a href="https://vishalydv.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Website-vishalydv.vercel.app-00F7FF?style=for-the-badge&logo=google-chrome&logoColor=black"/>
+  </a>
   <a href="mailto:vishuydv991@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail"/>
   </a>
@@ -141,6 +150,12 @@
   <a href="https://www.instagram.com/iivishalydv">
     <img src="https://img.shields.io/badge/Instagram-Follow-pink?style=for-the-badge&logo=instagram"/>
   </a>
+</p>
+
+<p align="center">
+  <b>Portfolio:</b> <a href="https://vishalydv.vercel.app">https://vishalydv.vercel.app</a> |
+  <b>Email:</b> <a href="mailto:vishuydv991@gmail.com">vishuydv991@gmail.com</a> |
+  <b>Location:</b> Prayagraj, Uttar Pradesh, India
 </p>
 
 <p align="center">
